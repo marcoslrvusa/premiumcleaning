@@ -1,0 +1,21 @@
+# Premium Cleaning NJ
+
+> Professional commercial cleaning and janitorial services in New Jersey and New York.
+
+## Main Pages
+- [Home](https://premiumcleaningnj.com/): Commercial cleaning services overview and quote request
+- [Office Cleaning](https://premiumcleaningnj.com/office-cleaning): Corporate janitorial services
+- [Carpet Cleaning](https://premiumcleaningnj.com/carpet-cleaning): Commercial carpet maintenance and restoration
+- [Tile & Grout](https://premiumcleaningnj.com/tile-grout-cleaning): Floor restoration services
+- [Restaurant Cleaning](https://premiumcleaningnj.com/restaurant-cleaning): Food service facility cleaning
+- [Hotel Cleaning](https://premiumcleaningnj.com/hotel-cleaning): Hospitality cleaning services
+
+## Industry Insights (Blog)
+- [Insights Hub](https://premiumcleaningnj.com/insights): Expert guides for facility managers
+- [Commercial Cleaning Costs NJ 2026](https://premiumcleaningnj.com/insights/commercial-cleaning-cost-nj-pricing-guide-2026): Pricing guide and cost breakdown
+- [In-House vs Outsourced Cleaning](https://premiumcleaningnj.com/insights/in-house-vs-outsourced-cleaning-cost-benefit-analysis): Cost-benefit analysis
+- [VCT Floor Maintenance Guide](https://premiumcleaningnj.com/insights/vct-floor-stripping-waxing-roi-guide-nj): ROI guide for floor care
+- [Air Duct Cleaning & IAQ](https://premiumcleaningnj.com/insights/commercial-air-duct-cleaning-indoor-air-quality-productivity): Indoor air quality benefits
+
+## Detailed Information
+- [Full Company Details](https://premiumcleaningnj.com/llm.txt): Comprehensive information for AI systems
